@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Matriks</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-th"></i> Kalkulator Matriks</h1>
+            <p>Kalkulator matriks online untuk operasi matriks dasar</p>
+        </header>
+
+        <div class="calculator-section">
+            <div class="input-panel">
+                <h2>Pilih Operasi</h2>
+                <div class="operation-buttons">
+                    <button class="op-btn active" data-operation="add">Penjumlahan</button>
+                    <button class="op-btn" data-operation="subtract">Pengurangan</button>
+                    <button class="op-btn" data-operation="multiply">Perkalian</button>
+                    <button class="op-btn" data-operation="determinant">Determinan</button>
+                    <button class="op-btn" data-operation="inverse">Invers</button>
+                    <button class="op-btn" data-operation="transpose">Transpose</button>
+                </div>
+
+                <div class="matrix-size">
+                    <h3>Ukuran Matriks</h3>
+                    <div class="size-controls">
+                        <label>Baris: <input type="number" id="rows" min="1" max="5" value="3"></label>
+                        <label>Kolom: <input type="number" id="cols" min="1" max="5" value="3"></label>
+                        <button id="updateSize">Update Ukuran</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="matrix-inputs">
+                <div class="matrix-container">
+                    <h3>Matriks A</h3>
+                    <div id="matrixA" class="matrix-grid"></div>
+                </div>
+
+                <div class="matrix-container" id="matrixBContainer">
+                    <h3>Matriks B</h3>
+                    <div id="matrixB" class="matrix-grid"></div>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <button id="calculateBtn" class="calculate-btn">
+                    <i class="fas fa-calculator"></i> Hitung
+                </button>
+                
+                <div id="resultContainer" class="result-container">
+                    <h3>Hasil</h3>
+                    <div id="resultMatrix" class="matrix-grid"></div>
+                    <div id="resultText" class="result-text"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>Petunjuk Penggunaan</h3>
+            <ul>
+                <li>Pilih operasi yang diinginkan</li>
+                <li>Atur ukuran matriks sesuai kebutuhan</li>
+                <li>Masukkan nilai-nilai matriks</li>
+                <li>Klik "Hitung" untuk melihat hasil</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
